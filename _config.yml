@@ -6,10 +6,10 @@
 name: Shouyu Yan
 
 # Short bio or description (displayed in the header)
-description: Machine learning for life science
+description: Notes on computational biology, data, and code
 
 # URL of your avatar or profile pic (you could use your GitHub profile pic)
-avatar: https://raw.githubusercontent.com/yanshouyu/yanshouyu.github.io/master/images/jekyll-logo.jpg
+avatar: /images/avatar.jpg
 
 #
 # Flags below are optional
@@ -18,12 +18,12 @@ avatar: https://raw.githubusercontent.com/yanshouyu/yanshouyu.github.io/master/i
 # Includes an icon in the footer for each username you enter
 footer-links:
   dribbble:
-  email:
+  email: yan.shouyu@gmail.com
   facebook:
   flickr:
   github: yanshouyu/yanshouyu.github.io
   instagram:
-  linkedin: shouyu-yan
+  linkedin:
   pinterest:
   rss: # just type anything here for a working RSS icon
   twitter: 
@@ -41,7 +41,7 @@ google_analytics:
 
 # Your website URL (e.g. http://barryclark.github.io or http://www.barryclark.co)
 # Used for Sitemap.xml and your RSS feed
-url:
+url: "https://yanshouyu.github.io"
 
 # If you're hosting your site at a Project repository on GitHub pages
 # (http://yourusername.github.io/repository-name)
@@ -73,7 +73,7 @@ sass:
   style: :expanded # You might prefer to minify using :compressed
 
 # Use the following plug-ins
-gems:
+plugins:
   - jekyll-sitemap # Create a sitemap using the official Jekyll sitemap gem
   - jekyll-feed # Create an Atom feed using the official Jekyll feed gem
 

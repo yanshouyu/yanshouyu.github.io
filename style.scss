@@ -177,6 +177,10 @@ img {
 
   img {
     border-radius: 5px;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: 50% 50%;
   }
 }
 
@@ -287,3 +291,11 @@ footer {
 // ... Otherwise it really bloats up the top of the CSS file and makes it difficult to find the start
 @import "highlights";
 @import "svg-icons";
+
+// Phase 0: footer colophon
+.footer .colophon {
+  margin: 12px 0 0;
+  font-size: 13px;
+  color: $gray;
+}
+
