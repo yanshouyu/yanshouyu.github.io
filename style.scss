@@ -275,6 +275,53 @@ nav {
   }
 }
 
+// Phase 1: tables. The statistics post is built around a five-column table,
+// so it has to survive a 740px column and a phone.
+.post {
+  table {
+    width: 100%;
+    margin: 1.8em 0;
+    border-collapse: collapse;
+    font-size: 14px;
+    line-height: 1.45;
+  }
+
+  th,
+  td {
+    padding: 7px 9px;
+    border-bottom: 1px solid $lightGray;
+    text-align: left;
+    vertical-align: top;
+  }
+
+  th {
+    background: #f4f4f4;
+    border-bottom: 1px solid #ddd;
+    font-weight: 600;
+  }
+
+  tbody tr:nth-child(even) {
+    background: #fafafa;
+  }
+
+  td code {
+    font-size: 12.5px;
+    white-space: nowrap;
+  }
+
+  @include mobile {
+    table {
+      display: block;
+      overflow-x: auto;
+    }
+
+    th,
+    td {
+      min-width: 120px;
+    }
+  }
+}
+
 .wrapper-footer {
   margin-top: 50px;
   border-top: 1px solid #ddd;
