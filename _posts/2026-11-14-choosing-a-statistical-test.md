@@ -12,7 +12,7 @@ The question stayed with me because the p-value was never the problem. The probl
 
 This is the table I keep next to my keyboard — the question, the test, the assumption that decides the row, and the scipy call. It is not a statistics lesson. It is the checklist I run before I look at a p-value.
 
-The code below is scipy 1.11 or later; the permutation shortcut needs 1.15.
+The code below needs scipy 1.11 or later — the permutation shortcut needs 1.15. The outputs shown come from scipy 1.15.3 on Python 3.10.10.
 
 ## Four questions before the test
 
