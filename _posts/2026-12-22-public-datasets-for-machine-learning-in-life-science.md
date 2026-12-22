@@ -2,7 +2,7 @@
 layout: post
 title: "Public datasets for machine learning in the life sciences"
 description: "A practical 2026 field guide to datasets for microbes, proteins, antibodies, interactions and graphs — with current licences and traps."
-date: 2027-01-05 00:00:00 -0500
+date: 2026-12-22 00:00:00 -0500
 series: "Notes to my past self"
 tags: [datasets, bioinformatics, machine-learning, curation]
 ---
