@@ -15,7 +15,7 @@ That split is not decoration. The registry contains no secret, so it can be sync
 
 ## Store the key
 
-Open Credential Manager → **Windows Credentials** → **Add a generic credential**, and fill in three fields:
+Open **Credential Manager** → **Windows Credentials** → **Add a generic credential**, and fill in three fields:
 
 | Field | Value |
 | --- | --- |
@@ -28,12 +28,28 @@ Only the third field is secret. The address and the user name are labels; I pick
 The command-line equivalent is:
 
 ```powershell
+# powershell
 cmdkey /generic:DeepSeek-API-Key /user:api-key /pass:"sk-..."
 ```
 
-It puts the key in shell history and, briefly, in the process list, so I use the dialog when the key matters. Rotating means `cmdkey /delete:DeepSeek-API-Key` and adding the new value.
+To confirm the entry:
 
-## Register the entry
+```powershell
+# powershell
+cmdkey /list:DeepSeek-API-Key
+```
+
+## Get the API Key for WSL
+
+Since WSL can run powershell commands, we can get the API key in WSL:
+
+```bash
+export DS_API_KEY=$(powershell.exe -NoProfile -Command '(Get-StoredCredential -Target "DeepSeek-API-Key").GetNetworkCredential().Password' | tr -d '\r')
+```
+
+Make sure to trim the Windows CRLF line endings.
+
+## Register the entry for other agents
 
 One entry is enough to show the shape:
 
